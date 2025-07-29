@@ -26,7 +26,7 @@ function prompt {
 }
 ```
 
-## Solución 3: Mostrar nombre personalizado para rutas específicas
+## Solución 3: Mostrar nombre personalizado para rutas específicas (This)
 ```powershell
 function prompt {
     $path = (Get-Location).Path
