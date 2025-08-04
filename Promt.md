@@ -39,6 +39,18 @@ function prompt {
 }
 ```
 
+```powershell
+function prompt {
+    $path = (Get-Location).Path
+    $customName = switch -Wildcard ($path) {
+        "*code_generator_v2*" { "repo_code_generator_v2" }
+        "*other_path*" { "custom_name" }
+        default { Split-Path -Leaf -Path $path }
+    }
+    "PS $customName> "
+}
+```
+
 ## Para aplicar los cambios:
 1. Edita tu perfil:
 ```powershell
