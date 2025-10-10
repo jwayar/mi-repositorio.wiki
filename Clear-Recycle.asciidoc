@@ -1,0 +1,4 @@
+Borrar papelera en w10
+Clear-RecycleBin -Force
+
+<img width="1348" height="158" alt="image" src="https://github.com/user-attachments/assets/84cf2b46-0bdc-4c87-9139-3339c75edcaf" />
