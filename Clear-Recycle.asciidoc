@@ -2,5 +2,3 @@ Borrar papelera en w10:
 ```
 Clear-RecycleBin -Force
 ```
-
-<img width="700" height="158" alt="Captura de pantalla 2025-10-10 114933" src="https://github.com/user-attachments/assets/494492dd-f05e-4410-8c6e-bc84704108b2" />
